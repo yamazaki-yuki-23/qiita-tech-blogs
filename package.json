@@ -10,6 +10,6 @@
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "@qiita/qiita-cli": "^1.12.0"
+    "@qiita/qiita-cli": "^1.13.0"
   }
 }
