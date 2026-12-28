@@ -15,7 +15,6 @@ ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
-
 ## TL;DR
 
 Next.js 16.5 の Cross-deployment caching で、`'use cache: remote'` のキャッシュがデプロイ後も再利用されるようになりました。ただし、次の5つに注意が必要です。
