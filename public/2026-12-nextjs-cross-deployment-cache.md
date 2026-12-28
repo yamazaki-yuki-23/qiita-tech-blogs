@@ -1,17 +1,17 @@
 ---
-title: "【Next.js 16.5】'use cache: remote' のキャッシュがデプロイ後も再利用される条件を検証した"
+title: '【Next.js 16.5】''use cache: remote'' のキャッシュがデプロイ後も再利用される条件を検証した'
 tags:
   - Next.js
   - React
   - Redis
-  - cache
+  - Cache
   - TypeScript
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-14T07:09:06+09:00'
+id: 26f848d3a033c926fc44
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
