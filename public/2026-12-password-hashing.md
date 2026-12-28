@@ -1,17 +1,17 @@
 ---
 title: パスワードはSHA-256でハッシュ化すれば、漏れても安全？
 tags:
-  - セキュリティ
-  - パスワード
+  - Security
+  - password
   - ハッシュ
-  - Argon2
-  - SHA256
+  - argon2
+  - sha256
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-28T09:20:40+09:00'
+id: d828cf77b9f4998925ba
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
